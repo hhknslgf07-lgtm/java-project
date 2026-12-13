@@ -33,3 +33,33 @@ javac src/*.java
 
 Run:
 java -cp src Main
+## Class Description
+
+### Student.java
+The Student class represents a student. It stores the student's name, ID, major, GPA, and credits.
+
+It includes methods to:
+- Get and update student information
+- Update GPA
+- Add credits
+- Check if a student is an honors student
+- Display student information
+
+### Course.java
+The Course class represents a course. It stores the course name, instructor, and an array of students.
+
+It includes methods to:
+- Add students to a course
+- Calculate the average GPA
+- Find the student with the highest credits
+- Display course information
+
+### Main.java
+The Main class contains the main method and runs the program.
+
+It creates five student objects, updates their GPA and credits, and displays student and course information. It also finds the student with the highest GPA, counts honors students, and calculates total credits.
+## Reflection
+
+While working on this project, I learned how to use object-oriented programming principles in Java. I created three classes: Student, Course, and Main. I learned how to use constructors, private fields, getters, setters, methods, and arrays of objects. I also practised working with multiple classes in one project.
+
+One of the challenges was organizing the code and making the classes work together correctly. I also learned how to calculate the average GPA, find students with the highest GPA and credits, and count honors students. This project helped me understand how object-oriented programming works in practice and improved my Java programming skills.
