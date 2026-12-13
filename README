@@ -1,0 +1,35 @@
+
+# Student Management System
+
+## Project Description
+This project is a Student Management System developed using Java.
+
+It allows users to manage student information and courses.
+
+## Features
+- Create student objects
+- Store student information
+- Update student GPA
+- Add credits
+- Check honors students
+- Calculate average GPA
+- Find the student with the highest credits
+- Find the student with the highest GPA
+
+## Project Structure
+- src/Student.java
+- src/Course.java
+- src/Main.java
+
+## Technologies
+- Java
+- Git
+- GitHub
+
+## How to Run
+
+Compile:
+javac src/*.java
+
+Run:
+java -cp src Main
